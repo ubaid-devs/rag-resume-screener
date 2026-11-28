@@ -227,3 +227,6 @@ chroma_store/
 
 # Temporary uploaded resumes
 temp_*
+
+# macOS
+.DS_Store
